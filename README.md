@@ -53,12 +53,14 @@ git clone https://github.com/user-sla/playwright-ecommerce-test-automation.git
 cd playwright-ecommerce-test-automation
 ```
 2. Install dependencies
-
-```npm install```
+```
+npm install
+```
 
 3. Install Playwright browsers
-
-```npx playwright install```
+```
+npx playwright install
+```
 
 4. Run the tests
 
