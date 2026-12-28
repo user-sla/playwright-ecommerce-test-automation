@@ -92,7 +92,7 @@ npx playwright show-report
 - [x] Set up Playwright with TypeScript
 - [x] Implement login page tests
 - [x] Introduce the Page Object Model
-- [ ] Implement product page tests
+- [x] Implement product page tests
 - [ ] Add cart functionality tests
 - [ ] Add checkout workflow tests
 - [ ] Configure GitHub Actions for CI
