@@ -28,8 +28,10 @@ The Products, Cart, and Checkout areas are planned next; they are not yet repres
 playwright-ecommerce-test-automation/
 ├── pages/
 │   └── LoginPage.ts
+│   └── ProductPage.ts
 ├── tests/
 │   └── login.spec.ts
+│   └── product.spec.ts
 ├── .github/
 │   └── workflows/
 ├── .gitignore
